@@ -1,4 +1,7 @@
-
+const developerDetails = {
+  name: 'Varddaan Gupta',
+  link: 'https://varddaan-gupta.pages.dev/'
+};
 
 const developerNameElements = document.querySelectorAll('[data-dev-name]');
 
@@ -167,7 +170,3 @@ const currentYear = new Date().getFullYear();
 for (const element of yearElements) {
   element.textContent = currentYear;
 }
-const developerDetails = {
-  name: 'Varddaan Gupta',
-  link: 'https://varddaan-gupta.pages.dev/'
-};
